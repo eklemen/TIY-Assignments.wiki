@@ -17,7 +17,7 @@
 * Often I feel that if something is out of my comfort zone I will not attempt to learn more.
 
 #### I. Introduction
-*There are two types of mindsets for learning, according to Carol Dweck. The first of which is the fixed mindset, where individuals do not engage in difficult tasks. On the other hand there is the growth mindset, where individuals enjoy challenges and really engulf themselves in hard tasks.
+* There are two types of mindsets for learning, according to Carol Dweck. The first of which is the fixed mindset, where individuals do not engage in difficult tasks. On the other hand there is the growth mindset, where individuals enjoy challenges and really engulf themselves in hard tasks.
 
 #### II. The fixed mindset
 * The fixed mindset is characterized by the belief that individuals are born with only a certain amount of ability, and cannot gain more.
