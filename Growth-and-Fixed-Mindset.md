@@ -34,11 +34,6 @@
 #### IV. How I relate to both mindsets
 * While some challenges are topics which I am not interested in, when there is a subject which interests me, I will readily absorb the information that is presented, and even solve problems to learn more. This is the growth mindset part of me.
 * On the other hand, most of the praise that I (and a lot of us) received from parents and teachers creates a fixed mindset for me, therefore sometimes I will not bother with the challenge and go back to something within my comfort zone.
-#### How I relate:
-* There are subjects that interest me, which when presented I will absorb all the info that is thrown at me about that topic. 
-* There is a connection between myself and the subject that creates a yearning for the complete understanding of that subject.
-* Most of the praise I received from teachers/parents has created a fixed mindset for me
-* Often I feel that if something is out of my comfort zone I will not attempt to learn
 
 #### Conclusion:
 * There are many good points that Carol Dweck points out about the two types of mindset and learning. 
