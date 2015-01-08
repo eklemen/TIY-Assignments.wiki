@@ -41,6 +41,8 @@
 * Individuals should be able to identify when they have encountered each mindset.
 * We should all be able to describe ourselves and what mindset we generally have.
 
+### Rough Draft
+
   Our brains can be classified under two contrasting mindsets, according to Carol Dweck. The first mindset is called a fixed mindset, hindered by challenges. The second mindset that Dweck describes is the growth mindset, or an eagerness for learning.
 
   A fixed mindset is characterized by the idea that individuals are born with a finite amount of ability, and no more. Fixed mindset individuals, when faced with a challenge, will readily give up and have no desire to understand or learn about the challenge. Challenging circumstances cause fixed mindset individuals to be places outside of their comfort zone, and they will try returning to their comfortable habits immediately.
