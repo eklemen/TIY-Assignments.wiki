@@ -54,7 +54,7 @@ I have personally noticed myself experiencing each of these two mindsets. At som
  There are many good points that Carol Dweck points out about the two types of mindset and learning. It is important for individuals to notice these mindsets, as well as which one is their dominant. There are many challenges we face, and the choice is within the individual to pursue the challenge or pass for an easier more familiar task.
 
 
-### FIRST DRAFT
+#### FIRST DRAFT
     We have an implicit understanding of how we interpret our own abilities and intelligence. According to Carol Dweck, there are two types or theories of mindset we experience. The first of which is the fixed mindset, where individuals believe the ability they are born with is inherent, and consequently cannot gain more. On the other hand, individuals exhibiting a growth mindset embrace challenge and gain knowledge through experience and hard work. These two mindsets can help define our own experiences into a category to better understand how we operate and learn best.
 
     The fixed mindset is just that, it's fixed. When a fixed mindset individual is faced with a challenging situation, failure would mean that their innate abilities were not good enough. Individuals displaying this mindset will not challenge themselves because it places them outside of their comfort zone, thus instilling the fear of failure. This theory suggests that praise for the individual (children in this case) being "smart" from peers and superiors reinforces the fixed mindset. Being praised for being smart causes individuals to believe that failure at something new or challenging will cause them to look or feel inadequate.
