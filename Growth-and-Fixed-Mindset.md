@@ -70,7 +70,6 @@ Aronson, C.S.; Fried, C.B.; Good, C. (2002). "Reducing the effects of stereotype
 
 #### Second Draft
 
-#### FIRST DRAFT
   We have an implicit understanding of how we interpret our own abilities and intelligence. According to Carol Dweck, there are two types or theories of mindset we experience. The first of which is the fixed mindset, where individuals believe the ability they are born with is inherent, and consequently cannot gain more. On the other hand, individuals exhibiting a growth mindset embrace challenge and gain knowledge through experience and hard work. These two mindsets can help define our own experiences into a category to better understand how we operate and learn best.
 
   The fixed mindset is just that, it's fixed. When a fixed mindset individual is faced with a challenging situation, failure would mean that their innate abilities were not good enough. Individuals displaying this mindset will not challenge themselves because it places them outside of their comfort zone, thus instilling the fear of failure. This theory suggests that praise for the individual (children in this case) being "smart" from peers and superiors reinforces the fixed mindset. Being praised for being smart causes individuals to believe that failure at something new or challenging will cause them to look or feel inadequate.
